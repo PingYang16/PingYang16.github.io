@@ -39,7 +39,7 @@ My research interest focus on leveraging machine learning and Bayesian optimizat
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ADSR TOC</div><img src='images/adsr_toc.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-T. Su, **P. Yang**, M. Goglia, P. Bai, H. Yang, C. Chang. Enhancing CO<sub>2</sub> C<sub>2</sub>H<sub>4</sub> Mixed Gas Prediction via MOF-based Thin Film QCM Sensor Array Integrated With Recognition Algorithms. [*Adv. Sens. Res.* **5**, e70232 (2026).](https://doi.org/10.1002/adsr.70232)
+T. Su, **P. Yang**, M. Goglia, P. Bai, H. Yang, C. Chang. Enhancing CO<sub>2</sub>/C<sub>2</sub>H<sub>4</sub> Mixed Gas Prediction via MOF-based Thin Film QCM Sensor Array Integrated With Recognition Algorithms. [*Adv. Sens. Res.* **5**, e70232 (2026).](https://doi.org/10.1002/adsr.70232)
 
 </div>
 </div>
